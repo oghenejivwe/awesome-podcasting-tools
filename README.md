@@ -36,6 +36,7 @@
 - [Hindenburg Journalist](https://hindenburg.com/) — A podcasting-specific audio editing tool.
 - [PodWrangle](https://podwrangle.com/) — Free browser-based podcast tools for recording, waveform trimming, noise removal, Whisper transcription, audio joining, and audio/video conversion, with local file processing and no account required.
 - [Cuefold Studio](https://payhip.com/getcuefold) – Local browser-based tool for selecting and exporting short video podcast clips with captions, SRT subtitles, and vertical or original framing.
+- [TranscriptWorks](https://transcriptworks.com/podcast-transcript) — Free podcast transcript generator with no sign-up. Paste an episode link and get the text, SRT or VTT.
 
 ## Podcast Hosting Platforms
 
